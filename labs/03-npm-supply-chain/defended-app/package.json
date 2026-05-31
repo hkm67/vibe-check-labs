@@ -1,0 +1,14 @@
+{
+  "name": "defended-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lab 3 reference — same victim app, hardened defaults.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "preinstall-check": "echo 'Reminder: ignore-scripts is on; allowlist explicitly if you need them.'"
+  },
+  "dependencies": {
+    "workshop-handy-utils": "1.0.0"
+  }
+}
