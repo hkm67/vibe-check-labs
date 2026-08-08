@@ -1,7 +1,7 @@
 # Vibe Check Workshop - Lab Source
 
-Read-only reference copies of the three labs from
-[BSides Vancouver 2026 - Vibe Check Workshop](https://github.com/hkm67/vibe-check-workshop).
+Read-only reference copies of the three labs from the
+[Vibe Check Workshop](https://github.com/hkm67/vibe-check-workshop).
 
 The labs are defanged: every payload writes a marker file instead of
 doing real damage, and there are no network exfil targets outside the
